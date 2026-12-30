@@ -1,0 +1,2270 @@
+[
+ {
+  "name": "ActRaiser",
+  "year": 1991,
+  "genre": "Strategy",
+  "plot": "Fight through side-scrolling stages, then guide a growing settlement from the clouds.",
+  "kind": "Super NES",
+  "art": "209",
+  "code": "snes-001"
+ },
+ {
+  "name": "ActRaiser 2",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Take wing over a fallen world and tackle the seven deadly sins.",
+  "kind": "Super NES",
+  "art": "202",
+  "code": "snes-002"
+ },
+ {
+  "name": "The Addams Family",
+  "year": 1992,
+  "genre": "Platformer",
+  "plot": "Search a mansion full of traps for the missing members of the family.",
+  "kind": "Super NES",
+  "art": "035",
+  "code": "snes-003"
+ },
+ {
+  "name": "Aero the Acro-Bat",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Dive through hoops and bounce between platforms at a circus under siege.",
+  "kind": "Super NES",
+  "art": "105",
+  "code": "snes-004"
+ },
+ {
+  "name": "Aerobiz",
+  "year": 1993,
+  "genre": "Simulation",
+  "plot": "Pick routes and buy planes to build an international airline.",
+  "kind": "Super NES",
+  "art": "115",
+  "code": "snes-005"
+ },
+ {
+  "name": "Aladdin",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Vault over rooftops, toss apples and escape on a flying carpet.",
+  "kind": "Super NES",
+  "art": "110",
+  "code": "snes-006"
+ },
+ {
+  "name": "Alien 3",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Rescue prisoners and seal off tunnels before the aliens get through.",
+  "kind": "Super NES",
+  "art": "409",
+  "code": "snes-007"
+ },
+ {
+  "name": "Animaniacs",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Run through movie sets collecting pieces of a stolen script.",
+  "kind": "Super NES",
+  "art": "600",
+  "code": "snes-008"
+ },
+ {
+  "name": "Out of This World",
+  "year": 1992,
+  "genre": "Adventure",
+  "plot": "A lab accident leaves a scientist alone on a strange and dangerous planet.",
+  "kind": "Super NES",
+  "art": "403",
+  "code": "snes-009"
+ },
+ {
+  "name": "Axelay",
+  "year": 1992,
+  "genre": "Shooter",
+  "plot": "Switch between overhead and side views in a one-ship war through space.",
+  "kind": "Super NES",
+  "art": "402",
+  "code": "snes-010"
+ },
+ {
+  "name": "Batman Returns",
+  "year": 1993,
+  "genre": "Brawler",
+  "plot": "Take on a circus gang in snowy streets with grapples and cape attacks.",
+  "kind": "Super NES",
+  "art": "518",
+  "code": "snes-011"
+ },
+ {
+  "name": "Battletoads in Battlemaniacs",
+  "year": 1993,
+  "genre": "Brawler",
+  "plot": "Trade punches, ride a turbo bike and dodge a relentless obstacle course.",
+  "kind": "Super NES",
+  "art": "505",
+  "code": "snes-012"
+ },
+ {
+  "name": "Biker Mice from Mars",
+  "year": 1994,
+  "genre": "Racing",
+  "plot": "Slide around isometric tracks on armed motorcycles.",
+  "kind": "Super NES",
+  "art": "319",
+  "code": "snes-013"
+ },
+ {
+  "name": "Blackthorne",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Step out of the shadows to fire, then duck back into cover.",
+  "kind": "Super NES",
+  "art": "428",
+  "code": "snes-014"
+ },
+ {
+  "name": "Brain Lord",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Solve intricate dungeon puzzles with a handful of helpful spirits.",
+  "kind": "Super NES",
+  "art": "230",
+  "code": "snes-015"
+ },
+ {
+  "name": "Bubsy in Claws Encounters of the Furred Kind",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Grab balls of yarn and glide across rooftops as a wisecracking bobcat.",
+  "kind": "Super NES",
+  "art": "031",
+  "code": "snes-016"
+ },
+ {
+  "name": "Bust-a-Move",
+  "year": 1995,
+  "genre": "Puzzle",
+  "plot": "Fire colored bubbles at the ceiling and knock down clusters before they descend.",
+  "kind": "Super NES",
+  "art": "322",
+  "code": "snes-017"
+ },
+ {
+  "name": "Captain Commando",
+  "year": 1995,
+  "genre": "Brawler",
+  "plot": "Bring a friend to clean up the city with a team of futuristic heroes.",
+  "kind": "Super NES",
+  "art": "624",
+  "code": "snes-018"
+ },
+ {
+  "name": "Castlevania: Dracula X",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Use a whip and special weapons to climb a castle full of monsters.",
+  "kind": "Super NES",
+  "art": "201",
+  "code": "snes-019"
+ },
+ {
+  "name": "Chrono Trigger",
+  "year": 1995,
+  "genre": "RPG",
+  "plot": "A malfunction at the fair opens a gate through time. Find a party and change the future.",
+  "kind": "Super NES",
+  "art": "521",
+  "code": "snes-020"
+ },
+ {
+  "name": "ClayFighter",
+  "year": 1993,
+  "genre": "Fighting",
+  "plot": "Stage a strange tournament with stop-motion clay fighters.",
+  "kind": "Super NES",
+  "art": "510",
+  "code": "snes-021"
+ },
+ {
+  "name": "Clue",
+  "year": 1992,
+  "genre": "Mystery",
+  "plot": "Compare clues to work out who committed the murder, where and with what weapon.",
+  "kind": "Super NES",
+  "art": "603",
+  "code": "snes-022"
+ },
+ {
+  "name": "Contra III: The Alien Wars",
+  "year": 1992,
+  "genre": "Action",
+  "plot": "Run, jump and fire in two directions through an invasion. A friend can cover your back.",
+  "kind": "Super NES",
+  "art": "626",
+  "code": "snes-023"
+ },
+ {
+  "name": "Cool Spot",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Bounce through oversized everyday places and free the other spots.",
+  "kind": "Super NES",
+  "art": "605",
+  "code": "snes-024"
+ },
+ {
+  "name": "Darius Twin",
+  "year": 1991,
+  "genre": "Shooter",
+  "plot": "Pick a path through a branching galaxy of mechanical sea creatures.",
+  "kind": "Super NES",
+  "art": "426",
+  "code": "snes-025"
+ },
+ {
+  "name": "Demon's Crest",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Collect magical crests to transform and reach new parts of the demon realm.",
+  "kind": "Super NES",
+  "art": "220",
+  "code": "snes-026"
+ },
+ {
+  "name": "Donkey Kong Country",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Swap partners, ride mine carts and track down a missing banana hoard.",
+  "kind": "Super NES",
+  "art": "112",
+  "code": "snes-027"
+ },
+ {
+  "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "year": 1995,
+  "genre": "Platformer",
+  "plot": "Board a pirate ship and use a spinning ponytail to glide between platforms.",
+  "kind": "Super NES",
+  "art": "114",
+  "code": "snes-028"
+ },
+ {
+  "name": "Doom",
+  "year": 1995,
+  "genre": "Shooter",
+  "plot": "Find keycards, secret rooms and enough ammunition to escape a demon invasion.",
+  "kind": "Super NES",
+  "art": "515",
+  "code": "snes-029"
+ },
+ {
+  "name": "EarthBound",
+  "year": 1995,
+  "genre": "RPG",
+  "plot": "A meteorite lands near home. Set out with a baseball bat and some very unusual friends.",
+  "kind": "Super NES",
+  "art": "418",
+  "code": "snes-030"
+ },
+ {
+  "name": "Earthworm Jim",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Swing across gaps and launch cows in a space suit built for a worm.",
+  "kind": "Super NES",
+  "art": "111",
+  "code": "snes-031"
+ },
+ {
+  "name": "Earthworm Jim 2",
+  "year": 1995,
+  "genre": "Platformer",
+  "plot": "Rescue a puppy, pilot a rocket and survive a quiz show in this strange sequel.",
+  "kind": "Super NES",
+  "art": "423",
+  "code": "snes-032"
+ },
+ {
+  "name": "F-Zero",
+  "year": 1991,
+  "genre": "Racing",
+  "plot": "Thread a hovering machine through futuristic tracks at blistering speeds.",
+  "kind": "Super NES",
+  "art": "001",
+  "code": "snes-033"
+ },
+ {
+  "name": "F1 ROC: Race of Champions",
+  "year": 1992,
+  "genre": "Racing",
+  "plot": "Tune your car and chase championship points on a season of Grand Prix circuits.",
+  "kind": "Super NES",
+  "art": "000",
+  "code": "snes-034"
+ },
+ {
+  "name": "Family Feud",
+  "year": 1993,
+  "genre": "Trivia",
+  "plot": "Guess the most popular survey answers before the other family steals the round.",
+  "kind": "Super NES",
+  "art": "601",
+  "code": "snes-035"
+ },
+ {
+  "name": "Fatal Fury 2",
+  "year": 1994,
+  "genre": "Fighting",
+  "plot": "Switch planes during a fight to evade an attack or ambush a rival.",
+  "kind": "Super NES",
+  "art": "504",
+  "code": "snes-036"
+ },
+ {
+  "name": "Final Fantasy II",
+  "year": 1991,
+  "genre": "RPG",
+  "plot": "A dark knight questions his orders and leads a rebellion against his king.",
+  "kind": "Super NES",
+  "art": "215",
+  "code": "snes-037"
+ },
+ {
+  "name": "Final Fantasy III",
+  "year": 1994,
+  "genre": "RPG",
+  "plot": "An empire seeks to harness ancient magic. Assemble a band of rebels to stop it.",
+  "kind": "Super NES",
+  "art": "208",
+  "code": "snes-038"
+ },
+ {
+  "name": "Final Fantasy Mystic Quest",
+  "year": 1992,
+  "genre": "RPG",
+  "plot": "Restore four elemental crystals in a role-playing adventure for first-time players.",
+  "kind": "Super NES",
+  "art": "207",
+  "code": "snes-039"
+ },
+ {
+  "name": "Final Fight",
+  "year": 1991,
+  "genre": "Brawler",
+  "plot": "Fight through Metro City to rescue the mayor’s daughter.",
+  "kind": "Super NES",
+  "art": "503",
+  "code": "snes-040"
+ },
+ {
+  "name": "Final Fight 2",
+  "year": 1993,
+  "genre": "Brawler",
+  "plot": "Take a two-player street fight around the world to stop a returning gang.",
+  "kind": "Super NES",
+  "art": "500",
+  "code": "snes-041"
+ },
+ {
+  "name": "Flashback",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Recover a missing memory and expose a conspiracy in a rotoscoped science fiction thriller.",
+  "kind": "Super NES",
+  "art": "425",
+  "code": "snes-042"
+ },
+ {
+  "name": "Ghoul Patrol",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Rescue citizens from supernatural trouble in a museum that has come to life.",
+  "kind": "Super NES",
+  "art": "520",
+  "code": "snes-043"
+ },
+ {
+  "name": "Goof Troop",
+  "year": 1993,
+  "genre": "Puzzle",
+  "plot": "Team up to move blocks, throw pots and solve puzzles on a pirate island.",
+  "kind": "Super NES",
+  "art": "022",
+  "code": "snes-044"
+ },
+ {
+  "name": "Gradius III",
+  "year": 1991,
+  "genre": "Shooter",
+  "plot": "Choose upgrades for your fighter before facing waves of enemies in deep space.",
+  "kind": "Super NES",
+  "art": "400",
+  "code": "snes-045"
+ },
+ {
+  "name": "Hagane: The Final Conflict",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Dash, flip and throw blades as a cybernetic ninja on a mission of revenge.",
+  "kind": "Super NES",
+  "art": "512",
+  "code": "snes-046"
+ },
+ {
+  "name": "Home Alone",
+  "year": 1991,
+  "genre": "Action",
+  "plot": "Recover valuables and outsmart two burglars in a house full of hiding places.",
+  "kind": "Super NES",
+  "art": "523",
+  "code": "snes-047"
+ },
+ {
+  "name": "Illusion of Gaia",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Explore ancient sites and change forms to solve puzzles and uncover lost history.",
+  "kind": "Super NES",
+  "art": "224",
+  "code": "snes-048"
+ },
+ {
+  "name": "Jeopardy!",
+  "year": 1992,
+  "genre": "Trivia",
+  "plot": "Choose a category, buzz in and remember to phrase your response as a question.",
+  "kind": "Super NES",
+  "art": "602",
+  "code": "snes-049"
+ },
+ {
+  "name": "Joe & Mac",
+  "year": 1992,
+  "genre": "Platformer",
+  "plot": "Pick up prehistoric weapons and take on dinosaurs with a second caveman.",
+  "kind": "Super NES",
+  "art": "121",
+  "code": "snes-050"
+ },
+ {
+  "name": "Jurassic Park 2: The Chaos Continues",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Return to the island for missions against dinosaurs and a rival corporation.",
+  "kind": "Super NES",
+  "art": "616",
+  "code": "snes-051"
+ },
+ {
+  "name": "Ken Griffey Jr. Presents Major League Baseball",
+  "year": 1994,
+  "genre": "Baseball",
+  "plot": "Draft a lineup and chase the pennant with all 28 big league clubs.",
+  "kind": "Super NES",
+  "art": "008",
+  "code": "snes-052"
+ },
+ {
+  "name": "King Arthur & the Knights of Justice",
+  "year": 1995,
+  "genre": "Adventure",
+  "plot": "Find the missing Knights of the Round Table and break a powerful spell.",
+  "kind": "Super NES",
+  "art": "222",
+  "code": "snes-053"
+ },
+ {
+  "name": "Kirby's Avalanche",
+  "year": 1995,
+  "genre": "Puzzle",
+  "plot": "Stack colored blobs and set off chain reactions to bury an opponent.",
+  "kind": "Super NES",
+  "art": "132",
+  "code": "snes-054"
+ },
+ {
+  "name": "Kirby's Dream Course",
+  "year": 1995,
+  "genre": "Sports",
+  "plot": "Line up a shot and clear enemies from floating miniature golf courses.",
+  "kind": "Super NES",
+  "art": "033",
+  "code": "snes-055"
+ },
+ {
+  "name": "The Legend of the Mystical Ninja",
+  "year": 1992,
+  "genre": "Adventure",
+  "plot": "Explore towns, play carnival games and fight through enemy hideouts in old Japan.",
+  "kind": "Super NES",
+  "art": "516",
+  "code": "snes-056"
+ },
+ {
+  "name": "The Legend of Zelda: A Link to the Past",
+  "year": 1992,
+  "genre": "Adventure",
+  "plot": "Travel between two versions of a kingdom to recover the missing maidens.",
+  "kind": "Super NES",
+  "art": "019",
+  "code": "snes-057"
+ },
+ {
+  "name": "Lemmings",
+  "year": 1992,
+  "genre": "Puzzle",
+  "plot": "Give tiny walkers jobs as builders, diggers and blockers to lead them to safety.",
+  "kind": "Super NES",
+  "art": "124",
+  "code": "snes-058"
+ },
+ {
+  "name": "The Lost Vikings",
+  "year": 1993,
+  "genre": "Puzzle",
+  "plot": "Switch among three stranded Vikings whose different abilities open a way home.",
+  "kind": "Super NES",
+  "art": "223",
+  "code": "snes-059"
+ },
+ {
+  "name": "Mario is Missing!",
+  "year": 1993,
+  "genre": "Educational",
+  "plot": "Return famous landmarks to the right cities in a trip around the globe.",
+  "kind": "Super NES",
+  "art": "622",
+  "code": "snes-060"
+ },
+ {
+  "name": "Mario Paint",
+  "year": 1992,
+  "genre": "Creative",
+  "plot": "Plug in the mouse to draw pictures, animate a scene or compose a tune.",
+  "kind": "Super NES",
+  "art": "127",
+  "code": "snes-061"
+ },
+ {
+  "name": "MechWarrior",
+  "year": 1993,
+  "genre": "Simulation",
+  "plot": "Enter the cockpit of a giant walking war machine and take mercenary contracts.",
+  "kind": "Super NES",
+  "art": "415",
+  "code": "snes-062"
+ },
+ {
+  "name": "Mega Man 7",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Defeat robot masters and turn their weapons against the next boss.",
+  "kind": "Super NES",
+  "art": "414",
+  "code": "snes-063"
+ },
+ {
+  "name": "Mega Man X",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Find armor capsules, wall-jump up shafts and win new weapons from rival robots.",
+  "kind": "Super NES",
+  "art": "413",
+  "code": "snes-064"
+ },
+ {
+  "name": "Mega Man X2",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Hunt three elusive enemies for the missing parts of a fallen ally.",
+  "kind": "Super NES",
+  "art": "412",
+  "code": "snes-065"
+ },
+ {
+  "name": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Leap through the changing animation styles of classic theatrical cartoons.",
+  "kind": "Super NES",
+  "art": "106",
+  "code": "snes-066"
+ },
+ {
+  "name": "Micro Machines",
+  "year": 1994,
+  "genre": "Racing",
+  "plot": "Race toy vehicles across breakfast tables, bathtubs and workbenches.",
+  "kind": "Super NES",
+  "art": "130",
+  "code": "snes-067"
+ },
+ {
+  "name": "Mighty Morphin Power Rangers",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Pick a ranger, battle through city streets and call in a giant robot.",
+  "kind": "Super NES",
+  "art": "025",
+  "code": "snes-068"
+ },
+ {
+  "name": "Mortal Kombat",
+  "year": 1993,
+  "genre": "Fighting",
+  "plot": "Learn the special moves of seven fighters in a deadly tournament.",
+  "kind": "Super NES",
+  "art": "012",
+  "code": "snes-069"
+ },
+ {
+  "name": "Mortal Kombat II",
+  "year": 1994,
+  "genre": "Fighting",
+  "plot": "Master new arena tricks as the tournament moves into another realm.",
+  "kind": "Super NES",
+  "art": "508",
+  "code": "snes-070"
+ },
+ {
+  "name": "Mortal Kombat 3",
+  "year": 1995,
+  "genre": "Fighting",
+  "plot": "Use the run button and chain attacks to keep your opponent under pressure.",
+  "kind": "Super NES",
+  "art": "511",
+  "code": "snes-071"
+ },
+ {
+  "name": "NBA Jam",
+  "year": 1994,
+  "genre": "Basketball",
+  "plot": "Two on two, huge dunks and a hot streak that sets the ball on fire.",
+  "kind": "Super NES",
+  "art": "006",
+  "code": "snes-072"
+ },
+ {
+  "name": "NBA Jam Tournament Edition",
+  "year": 1995,
+  "genre": "Basketball",
+  "plot": "Swap players between quarters and try the tournament rules with friends.",
+  "kind": "Super NES",
+  "art": "300",
+  "code": "snes-073"
+ },
+ {
+  "name": "Ninja Gaiden Trilogy",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Follow a ninja across three adventures collected on one cartridge.",
+  "kind": "Super NES",
+  "art": "513",
+  "code": "snes-074"
+ },
+ {
+  "name": "The Ninja Warriors",
+  "year": 1994,
+  "genre": "Brawler",
+  "plot": "Choose a mechanical fighter and battle through an army with throws and special attacks.",
+  "kind": "Super NES",
+  "art": "514",
+  "code": "snes-075"
+ },
+ {
+  "name": "Ogre Battle: The March of the Black Queen",
+  "year": 1995,
+  "genre": "Strategy",
+  "plot": "Organize squads, liberate towns and keep a close eye on public support.",
+  "kind": "Super NES",
+  "art": "221",
+  "code": "snes-076"
+ },
+ {
+  "name": "Pac-Attack",
+  "year": 1993,
+  "genre": "Puzzle",
+  "plot": "Fit blocks into rows and line up ghosts for a hungry visitor.",
+  "kind": "Super NES",
+  "art": "131",
+  "code": "snes-077"
+ },
+ {
+  "name": "Pac-Man 2: The New Adventures",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Guide the star indirectly with a slingshot and see how his mood changes.",
+  "kind": "Super NES",
+  "art": "630",
+  "code": "snes-078"
+ },
+ {
+  "name": "Pilotwings",
+  "year": 1991,
+  "genre": "Simulation",
+  "plot": "Earn a license in skydiving, hang gliding and light aircraft.",
+  "kind": "Super NES",
+  "art": "325",
+  "code": "snes-079"
+ },
+ {
+  "name": "Pocky & Rocky",
+  "year": 1993,
+  "genre": "Shooter",
+  "plot": "A shrine maiden and a raccoon trade magic cards and leaves in a cooperative adventure.",
+  "kind": "Super NES",
+  "art": "225",
+  "code": "snes-080"
+ },
+ {
+  "name": "Pocky & Rocky 2",
+  "year": 1994,
+  "genre": "Shooter",
+  "plot": "Recruit new companions and combine powers to save a princess.",
+  "kind": "Super NES",
+  "art": "229",
+  "code": "snes-081"
+ },
+ {
+  "name": "Populous",
+  "year": 1991,
+  "genre": "Strategy",
+  "plot": "Raise land and shape coastlines to help a civilization spread across the map.",
+  "kind": "Super NES",
+  "art": "618",
+  "code": "snes-082"
+ },
+ {
+  "name": "Primal Rage",
+  "year": 1995,
+  "genre": "Fighting",
+  "plot": "Ancient beasts battle for control of the planet after a cataclysm.",
+  "kind": "Super NES",
+  "art": "018",
+  "code": "snes-083"
+ },
+ {
+  "name": "Raiden Trad",
+  "year": 1992,
+  "genre": "Shooter",
+  "plot": "Collect weapon medals and weave through enemy fire over occupied territory.",
+  "kind": "Super NES",
+  "art": "429",
+  "code": "snes-084"
+ },
+ {
+  "name": "Rock n' Roll Racing",
+  "year": 1993,
+  "genre": "Racing",
+  "plot": "Blast rivals off winding tracks to a soundtrack of hard rock classics.",
+  "kind": "Super NES",
+  "art": "334",
+  "code": "snes-085"
+ },
+ {
+  "name": "Rocky Rodent",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Change hairstyles to grab onto ledges, swing across gaps and attack enemies.",
+  "kind": "Super NES",
+  "art": "107",
+  "code": "snes-086"
+ },
+ {
+  "name": "Secret of Mana",
+  "year": 1993,
+  "genre": "RPG",
+  "plot": "Restore magic to a fading world with friends who can join the battle on the same screen.",
+  "kind": "Super NES",
+  "art": "231",
+  "code": "snes-087"
+ },
+ {
+  "name": "Secret of the Stars",
+  "year": 1995,
+  "genre": "RPG",
+  "plot": "Switch between two parties to explore dungeons and rebuild a town.",
+  "kind": "Super NES",
+  "art": "232",
+  "code": "snes-088"
+ },
+ {
+  "name": "Shadowrun",
+  "year": 1993,
+  "genre": "RPG",
+  "plot": "A man wakes up in a morgue and follows a trail through the streets of a cyberpunk Seattle.",
+  "kind": "Super NES",
+  "art": "619",
+  "code": "snes-089"
+ },
+ {
+  "name": "Sid Meier's Civilization",
+  "year": 1995,
+  "genre": "Strategy",
+  "plot": "Grow a single settlement into an empire through exploration, trade and invention.",
+  "kind": "Super NES",
+  "art": "623",
+  "code": "snes-090"
+ },
+ {
+  "name": "SimAnt",
+  "year": 1993,
+  "genre": "Simulation",
+  "plot": "Build tunnels, gather food and defend the colony against a rival nest.",
+  "kind": "Super NES",
+  "art": "613",
+  "code": "snes-091"
+ },
+ {
+  "name": "SimCity",
+  "year": 1991,
+  "genre": "Simulation",
+  "plot": "Lay out streets and build a city while balancing taxes, traffic and disasters.",
+  "kind": "Super NES",
+  "art": "621",
+  "code": "snes-092"
+ },
+ {
+  "name": "Soul Blazer",
+  "year": 1992,
+  "genre": "RPG",
+  "plot": "Free trapped souls one by one to bring deserted towns back to life.",
+  "kind": "Super NES",
+  "art": "228",
+  "code": "snes-093"
+ },
+ {
+  "name": "Sparkster",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Charge a rocket pack to ricochet around walls and slash through enemies.",
+  "kind": "Super NES",
+  "art": "427",
+  "code": "snes-094"
+ },
+ {
+  "name": "Star Fox",
+  "year": 1993,
+  "genre": "Shooter",
+  "plot": "Lead a squadron through asteroid fields and enemy bases in polygonal space combat.",
+  "kind": "Super NES",
+  "art": "024",
+  "code": "snes-095"
+ },
+ {
+  "name": "Street Fighter II: The World Warrior",
+  "year": 1992,
+  "genre": "Fighting",
+  "plot": "Choose a fighter and travel the world, perfecting throws, counters and special moves.",
+  "kind": "Super NES",
+  "art": "509",
+  "code": "snes-096"
+ },
+ {
+  "name": "Street Fighter II Turbo: Hyper Fighting",
+  "year": 1993,
+  "genre": "Fighting",
+  "plot": "Turn up the speed and test your reflexes against a second player.",
+  "kind": "Super NES",
+  "art": "501",
+  "code": "snes-097"
+ },
+ {
+  "name": "Super Bomberman",
+  "year": 1993,
+  "genre": "Puzzle",
+  "plot": "Blow paths through a maze and trap friends in a four-player battle.",
+  "kind": "Super NES",
+  "art": "531",
+  "code": "snes-098"
+ },
+ {
+  "name": "Super Bomberman 2",
+  "year": 1994,
+  "genre": "Puzzle",
+  "plot": "Time a chain of explosions to destroy obstacles and corner an opponent.",
+  "kind": "Super NES",
+  "art": "419",
+  "code": "snes-099"
+ },
+ {
+  "name": "Super Castlevania IV",
+  "year": 1991,
+  "genre": "Action",
+  "plot": "Swing a whip in eight directions and hang from rings to cross deep pits.",
+  "kind": "Super NES",
+  "art": "203",
+  "code": "snes-100"
+ },
+ {
+  "name": "Super Double Dragon",
+  "year": 1992,
+  "genre": "Brawler",
+  "plot": "Two martial artists take to the streets with blocks, grabs and spinning kicks.",
+  "kind": "Super NES",
+  "art": "015",
+  "code": "snes-101"
+ },
+ {
+  "name": "Super Ghouls 'n Ghosts",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Find enchanted armor and fight through a kingdom overrun by the undead.",
+  "kind": "Super NES",
+  "art": "210",
+  "code": "snes-102"
+ },
+ {
+  "name": "Super Mario All-Stars",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Explore four classic platform adventures with updated graphics and save slots.",
+  "kind": "Super NES",
+  "art": "119",
+  "code": "snes-103"
+ },
+ {
+  "name": "Jurassic Park",
+  "year": 1993,
+  "genre": "Adventure",
+  "plot": "Search a dinosaur park from overhead, then enter its buildings in first person.",
+  "kind": "Super NES",
+  "art": "615",
+  "code": "snes-104"
+ },
+ {
+  "name": "Super Mario Kart",
+  "year": 1992,
+  "genre": "Racing",
+  "plot": "Race for cups and try a split-screen balloon battle with a friend.",
+  "kind": "Super NES",
+  "art": "131",
+  "code": "snes-105"
+ },
+ {
+  "name": "Super Mario World",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Discover secret exits, fly with a cape and uncover the paths through Dinosaur Land.",
+  "kind": "Super NES",
+  "art": "100",
+  "code": "snes-106"
+ },
+ {
+  "name": "Super Mario World 2: Yoshi's Island",
+  "year": 1995,
+  "genre": "Platformer",
+  "plot": "Aim eggs at tricky angles and protect a tiny passenger through hand-drawn stages.",
+  "kind": "Super NES",
+  "art": "104",
+  "code": "snes-107"
+ },
+ {
+  "name": "Super Metroid",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Track a stolen creature across an alien planet and find upgrades hidden behind every wall.",
+  "kind": "Super NES",
+  "art": "408",
+  "code": "snes-108"
+ },
+ {
+  "name": "Super Off Road",
+  "year": 1991,
+  "genre": "Racing",
+  "plot": "Steer a tiny truck over dirt jumps and use nitro to beat the pack.",
+  "kind": "Super NES",
+  "art": "005",
+  "code": "snes-109"
+ },
+ {
+  "name": "Super Punch-Out!!",
+  "year": 1994,
+  "genre": "Boxing",
+  "plot": "Study each boxer’s tell and duck just in time to land a counterpunch.",
+  "kind": "Super NES",
+  "art": "313",
+  "code": "snes-110"
+ },
+ {
+  "name": "Super R-Type",
+  "year": 1991,
+  "genre": "Shooter",
+  "plot": "Charge the beam cannon and position a floating weapon pod to shield your ship.",
+  "kind": "Super NES",
+  "art": "432",
+  "code": "snes-111"
+ },
+ {
+  "name": "Super Star Wars",
+  "year": 1992,
+  "genre": "Action",
+  "plot": "Cross the desert on foot and pilot a fighter in a desperate space battle.",
+  "kind": "Super NES",
+  "art": "404",
+  "code": "snes-112"
+ },
+ {
+  "name": "Super Star Wars: The Empire Strikes Back",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Ride through the snow and train in a swamp before a showdown in the clouds.",
+  "kind": "Super NES",
+  "art": "411",
+  "code": "snes-113"
+ },
+ {
+  "name": "Super Star Wars: Return of the Jedi",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Battle through a palace and race between trees on the way to a final assault.",
+  "kind": "Super NES",
+  "art": "424",
+  "code": "snes-114"
+ },
+ {
+  "name": "Super Street Fighter II: The New Challengers",
+  "year": 1994,
+  "genre": "Fighting",
+  "plot": "Try four new fighters and master their combos in a head-to-head tournament.",
+  "kind": "Super NES",
+  "art": "517",
+  "code": "snes-115"
+ },
+ {
+  "name": "Super Tennis",
+  "year": 1991,
+  "genre": "Tennis",
+  "plot": "Play singles or doubles and change your tactics on grass, clay and hard courts.",
+  "kind": "Super NES",
+  "art": "011",
+  "code": "snes-116"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+  "year": 1992,
+  "genre": "Brawler",
+  "plot": "Team up to recover a stolen landmark in a street fight that jumps through time.",
+  "kind": "Super NES",
+  "art": "530",
+  "code": "snes-117"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+  "year": 1993,
+  "genre": "Fighting",
+  "plot": "Build up a power gauge and unleash a special attack at just the right moment.",
+  "kind": "Super NES",
+  "art": "524",
+  "code": "snes-118"
+ },
+ {
+  "name": "Tetris & Dr. Mario",
+  "year": 1994,
+  "genre": "Puzzle",
+  "plot": "Switch between two puzzle classics or compete in a mixed two-player match.",
+  "kind": "Super NES",
+  "art": "128",
+  "code": "snes-119"
+ },
+ {
+  "name": "Tiny Toon Adventures: Buster Busts Loose!",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Dash up walls and race a train in a series of cartoon adventures.",
+  "kind": "Super NES",
+  "art": "102",
+  "code": "snes-120"
+ },
+ {
+  "name": "Wild Guns",
+  "year": 1995,
+  "genre": "Shooter",
+  "plot": "Dodge, aim and shoot your way through a Western town filled with machines.",
+  "kind": "Super NES",
+  "art": "533",
+  "code": "snes-121"
+ },
+ {
+  "name": "Wing Commander",
+  "year": 1992,
+  "genre": "Simulation",
+  "plot": "Fly missions with a wingman and see how each victory changes the campaign.",
+  "kind": "Super NES",
+  "art": "401",
+  "code": "snes-122"
+ },
+ {
+  "name": "Winter Olympic Games: Lillehammer '94",
+  "year": 1994,
+  "genre": "Sports",
+  "plot": "Take on the slopes, ski jumps and ice rinks of Lillehammer.",
+  "kind": "Super NES",
+  "art": "312",
+  "code": "snes-123"
+ },
+ {
+  "name": "Wolverine: Adamantium Rage",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Manage a healing ability while clawing through enemies from a mysterious past.",
+  "kind": "Super NES",
+  "art": "529",
+  "code": "snes-124"
+ },
+ {
+  "name": "WWF Super WrestleMania",
+  "year": 1992,
+  "genre": "Wrestling",
+  "plot": "Pick a wrestling star and climb into the ring for singles or tag team action.",
+  "kind": "Super NES",
+  "art": "014",
+  "code": "snes-125"
+ },
+ {
+  "name": "Zool: Ninja of the Nth Dimension",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Race a nimble alien across candy-covered worlds in search of hidden bonuses.",
+  "kind": "Super NES",
+  "art": "635",
+  "code": "snes-126"
+ },
+ {
+  "name": "Alex Kidd in the Enchanted Castle",
+  "year": 1990,
+  "genre": "Platformer",
+  "plot": "Break blocks and play rock-paper-scissors for a chance to enter the enchanted castle.",
+  "kind": "Sega Genesis",
+  "art": "101",
+  "code": "genesis-001"
+ },
+ {
+  "name": "Alien Storm",
+  "year": 1991,
+  "genre": "Brawler",
+  "plot": "Hunt shape-shifting invaders through the city and blast them in first-person shooting galleries.",
+  "kind": "Sega Genesis",
+  "art": "525",
+  "code": "genesis-002"
+ },
+ {
+  "name": "Altered Beast",
+  "year": 1989,
+  "genre": "Brawler",
+  "plot": "Gather spirit orbs to transform into powerful beasts in a rescue mission from the underworld.",
+  "kind": "Sega Genesis",
+  "art": "528",
+  "code": "genesis-003"
+ },
+ {
+  "name": "The Aquatic Games Starring James Pond and The Aquabats",
+  "year": 1992,
+  "genre": "Sports",
+  "plot": "Compete in a seaside meet with underwater events and a cast of athletic fish.",
+  "kind": "Sega Genesis",
+  "art": "614",
+  "code": "genesis-004"
+ },
+ {
+  "name": "Arrow Flash",
+  "year": 1990,
+  "genre": "Shooter",
+  "plot": "Transform from jet to robot to counter attacks in the upper atmosphere.",
+  "kind": "Sega Genesis",
+  "art": "406",
+  "code": "genesis-005"
+ },
+ {
+  "name": "Atomic Robo-Kid",
+  "year": 1990,
+  "genre": "Shooter",
+  "plot": "Blast through narrow corridors and challenge rival robots to duels.",
+  "kind": "Sega Genesis",
+  "art": "417",
+  "code": "genesis-006"
+ },
+ {
+  "name": "Ayrton Senna's Super Monaco GP II",
+  "year": 1992,
+  "genre": "Racing",
+  "plot": "Choose a team and fine-tune your car for a season of Grand Prix racing.",
+  "kind": "Sega Genesis",
+  "art": "028",
+  "code": "genesis-007"
+ },
+ {
+  "name": "Batman: Revenge of the Joker",
+  "year": 1992,
+  "genre": "Action",
+  "plot": "Use a variety of projectile weapons to track a criminal mastermind across Gotham.",
+  "kind": "Sega Genesis",
+  "art": "502",
+  "code": "genesis-008"
+ },
+ {
+  "name": "BattleTech",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Pilot a towering mech and complete missions behind enemy lines with a friend at the controls.",
+  "kind": "Sega Genesis",
+  "art": "629",
+  "code": "genesis-009"
+ },
+ {
+  "name": "Battletoads",
+  "year": 1993,
+  "genre": "Brawler",
+  "plot": "Race through a tunnel on a speeder and battle an army of mutants.",
+  "kind": "Sega Genesis",
+  "art": "526",
+  "code": "genesis-010"
+ },
+ {
+  "name": "Beyond Oasis",
+  "year": 1995,
+  "genre": "Adventure",
+  "plot": "Summon elemental spirits with a golden armlet and discover the secrets of an island kingdom.",
+  "kind": "Sega Genesis",
+  "art": "218",
+  "code": "genesis-011"
+ },
+ {
+  "name": "Bio-Hazard Battle",
+  "year": 1992,
+  "genre": "Shooter",
+  "plot": "Pilot an organic fighter over a world overrun by mutant creatures.",
+  "kind": "Sega Genesis",
+  "art": "434",
+  "code": "genesis-012"
+ },
+ {
+  "name": "Bonanza Bros.",
+  "year": 1991,
+  "genre": "Action",
+  "plot": "Sneak through buildings with a partner, grabbing valuables and evading the guards.",
+  "kind": "Sega Genesis",
+  "art": "534",
+  "code": "genesis-013"
+ },
+ {
+  "name": "Boogerman: A Pick and Flick Adventure",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Sling an assortment of disgusting projectiles at a very unlucky set of enemies.",
+  "kind": "Sega Genesis",
+  "art": "634",
+  "code": "genesis-014"
+ },
+ {
+  "name": "Bulls vs Lakers and the NBA Playoffs",
+  "year": 1992,
+  "genre": "Basketball",
+  "plot": "Take a team through the playoffs in a recreation of the 1991 championship race.",
+  "kind": "Sega Genesis",
+  "art": "311",
+  "code": "genesis-015"
+ },
+ {
+  "name": "California Games",
+  "year": 1992,
+  "genre": "Sports",
+  "plot": "Show off in surfing, skateboarding and other outdoor competitions.",
+  "kind": "Sega Genesis",
+  "art": "133",
+  "code": "genesis-016"
+ },
+ {
+  "name": "Castle of Illusion Starring Mickey Mouse",
+  "year": 1990,
+  "genre": "Platformer",
+  "plot": "Jump into enchanted worlds to recover the gems needed to build a rainbow bridge.",
+  "kind": "Sega Genesis",
+  "art": "230",
+  "code": "genesis-017"
+ },
+ {
+  "name": "Castlevania: Bloodlines",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Choose a whip or a spear and pursue an ancient evil across Europe.",
+  "kind": "Sega Genesis",
+  "art": "522",
+  "code": "genesis-018"
+ },
+ {
+  "name": "Columns",
+  "year": 1990,
+  "genre": "Puzzle",
+  "plot": "Rotate falling stacks of jewels and make matches along rows, columns or diagonals.",
+  "kind": "Sega Genesis",
+  "art": "606",
+  "code": "genesis-019"
+ },
+ {
+  "name": "Columns III",
+  "year": 1994,
+  "genre": "Puzzle",
+  "plot": "Chain gem combinations together to raise the floor beneath your opponents.",
+  "kind": "Sega Genesis",
+  "art": "128",
+  "code": "genesis-020"
+ },
+ {
+  "name": "Comix Zone",
+  "year": 1995,
+  "genre": "Brawler",
+  "plot": "A comic artist is trapped inside his own book. Punch through the borders between panels.",
+  "kind": "Sega Genesis",
+  "art": "525",
+  "code": "genesis-021"
+ },
+ {
+  "name": "Crusader of Centy",
+  "year": 1995,
+  "genre": "Adventure",
+  "plot": "Learn to talk to animals and combine the abilities of two companions at a time.",
+  "kind": "Sega Genesis",
+  "art": "216",
+  "code": "genesis-022"
+ },
+ {
+  "name": "Desert Strike: Return to the Gulf",
+  "year": 1992,
+  "genre": "Action",
+  "plot": "Fly an attack helicopter through the desert while keeping an eye on fuel and ammunition.",
+  "kind": "Sega Genesis",
+  "art": "029",
+  "code": "genesis-023"
+ },
+ {
+  "name": "Dick Tracy",
+  "year": 1991,
+  "genre": "Action",
+  "plot": "Patrol the city with a pistol and clear threats from the far side of the street.",
+  "kind": "Sega Genesis",
+  "art": "618",
+  "code": "genesis-024"
+ },
+ {
+  "name": "Dr. Robotnik's Mean Bean Machine",
+  "year": 1993,
+  "genre": "Puzzle",
+  "plot": "Line up groups of beans and send a cascade of trouble across the screen.",
+  "kind": "Sega Genesis",
+  "art": "634",
+  "code": "genesis-025"
+ },
+ {
+  "name": "Dragon's Revenge",
+  "year": 1993,
+  "genre": "Pinball",
+  "plot": "Keep the ball alive as you battle monsters on a fantasy pinball table.",
+  "kind": "Sega Genesis",
+  "art": "020",
+  "code": "genesis-026"
+ },
+ {
+  "name": "Dune: The Battle for Arrakis",
+  "year": 1994,
+  "genre": "Strategy",
+  "plot": "Harvest spice, construct a base and fight for control of a desert planet.",
+  "kind": "Sega Genesis",
+  "art": "604",
+  "code": "genesis-027"
+ },
+ {
+  "name": "Dynamite Headdy",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Swap puppet heads for new powers while battling across elaborate stage sets.",
+  "kind": "Sega Genesis",
+  "art": "600",
+  "code": "genesis-028"
+ },
+ {
+  "name": "Ecco Jr.",
+  "year": 1995,
+  "genre": "Adventure",
+  "plot": "Help three young sea creatures find a whale in an underwater scavenger hunt.",
+  "kind": "Sega Genesis",
+  "art": "431",
+  "code": "genesis-029"
+ },
+ {
+  "name": "Ecco the Dolphin",
+  "year": 1992,
+  "genre": "Adventure",
+  "plot": "Use sonar to navigate the ocean and search for your missing pod.",
+  "kind": "Sega Genesis",
+  "art": "034",
+  "code": "genesis-030"
+ },
+ {
+  "name": "Ecco: The Tides of Time",
+  "year": 1994,
+  "genre": "Adventure",
+  "plot": "Swim through time and transform into other creatures to protect the ocean.",
+  "kind": "Sega Genesis",
+  "art": "430",
+  "code": "genesis-031"
+ },
+ {
+  "name": "Elemental Master",
+  "year": 1993,
+  "genre": "Shooter",
+  "plot": "Fire magic forward or backward as an advancing enemy army surrounds you.",
+  "kind": "Sega Genesis",
+  "art": "215",
+  "code": "genesis-032"
+ },
+ {
+  "name": "Eternal Champions",
+  "year": 1993,
+  "genre": "Fighting",
+  "plot": "Warriors from different eras face off for the chance to change their fates.",
+  "kind": "Sega Genesis",
+  "art": "508",
+  "code": "genesis-033"
+ },
+ {
+  "name": "Evander Holyfield’s Real Deal Boxing",
+  "year": 1992,
+  "genre": "Boxing",
+  "plot": "Create a boxer and train between matches on the way to the heavyweight title.",
+  "kind": "Sega Genesis",
+  "art": "316",
+  "code": "genesis-034"
+ },
+ {
+  "name": "F-15 Strike Eagle II",
+  "year": 1993,
+  "genre": "Simulation",
+  "plot": "Fly combat missions against ground targets and enemy aircraft.",
+  "kind": "Sega Genesis",
+  "art": "004",
+  "code": "genesis-035"
+ },
+ {
+  "name": "F-117 Night Storm",
+  "year": 1993,
+  "genre": "Simulation",
+  "plot": "Take a stealth aircraft through nighttime missions in the Persian Gulf.",
+  "kind": "Sega Genesis",
+  "art": "324",
+  "code": "genesis-036"
+ },
+ {
+  "name": "Fantasia",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Recover stray musical notes in a series of worlds inspired by classical music.",
+  "kind": "Sega Genesis",
+  "art": "206",
+  "code": "genesis-037"
+ },
+ {
+  "name": "Fatal Labyrinth",
+  "year": 1991,
+  "genre": "RPG",
+  "plot": "Search changing dungeon floors for weapons and enough food to survive.",
+  "kind": "Sega Genesis",
+  "art": "214",
+  "code": "genesis-038"
+ },
+ {
+  "name": "FIFA International Soccer",
+  "year": 1993,
+  "genre": "Soccer",
+  "plot": "Pass and shoot from a diagonal camera angle on the international stage.",
+  "kind": "Sega Genesis",
+  "art": "010",
+  "code": "genesis-039"
+ },
+ {
+  "name": "Forgotten Worlds",
+  "year": 1989,
+  "genre": "Shooter",
+  "plot": "Rotate your weapon through a full circle as you fly over a ruined civilization.",
+  "kind": "Sega Genesis",
+  "art": "435",
+  "code": "genesis-040"
+ },
+ {
+  "name": "Gain Ground",
+  "year": 1991,
+  "genre": "Strategy",
+  "plot": "Rescue stranded allies and choose the right warrior to clear each battlefield.",
+  "kind": "Sega Genesis",
+  "art": "628",
+  "code": "genesis-041"
+ },
+ {
+  "name": "Gargoyles",
+  "year": 1995,
+  "genre": "Platformer",
+  "plot": "Glide between rooftops and climb walls in a battle against an ancient artifact.",
+  "kind": "Sega Genesis",
+  "art": "519",
+  "code": "genesis-042"
+ },
+ {
+  "name": "Ghouls 'n Ghosts",
+  "year": 1989,
+  "genre": "Platformer",
+  "plot": "Fight through graveyards in a fragile suit of armor and brave the journey a second time.",
+  "kind": "Sega Genesis",
+  "art": "204",
+  "code": "genesis-043"
+ },
+ {
+  "name": "Golden Axe",
+  "year": 1990,
+  "genre": "Brawler",
+  "plot": "Ride fire-breathing creatures and call on magic to rescue a kidnapped royal family.",
+  "kind": "Sega Genesis",
+  "art": "219",
+  "code": "genesis-044"
+ },
+ {
+  "name": "Golden Axe II",
+  "year": 1992,
+  "genre": "Brawler",
+  "plot": "Choose one of three warriors and use magic books to reclaim a legendary weapon.",
+  "kind": "Sega Genesis",
+  "art": "220",
+  "code": "genesis-045"
+ },
+ {
+  "name": "Grind Stormer",
+  "year": 1994,
+  "genre": "Shooter",
+  "plot": "Fly into a dense curtain of fire and take down enormous mechanical bosses.",
+  "kind": "Sega Genesis",
+  "art": "410",
+  "code": "genesis-046"
+ },
+ {
+  "name": "Gunstar Heroes",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Combine two weapons into one and challenge an army of robots with a friend.",
+  "kind": "Sega Genesis",
+  "art": "424",
+  "code": "genesis-047"
+ },
+ {
+  "name": "Haunting Starring Polterguy",
+  "year": 1993,
+  "genre": "Comedy",
+  "plot": "Possess furniture and frighten a family out of a succession of houses.",
+  "kind": "Sega Genesis",
+  "art": "520",
+  "code": "genesis-048"
+ },
+ {
+  "name": "Herzog Zwei",
+  "year": 1990,
+  "genre": "Strategy",
+  "plot": "Carry units across the map in a transforming aircraft and capture enemy bases.",
+  "kind": "Sega Genesis",
+  "art": "028",
+  "code": "genesis-049"
+ },
+ {
+  "name": "Joe Montana Football",
+  "year": 1991,
+  "genre": "Football",
+  "plot": "Choose plays from the huddle or ask the quarterback for a suggestion.",
+  "kind": "Sega Genesis",
+  "art": "304",
+  "code": "genesis-050"
+ },
+ {
+  "name": "The Jungle Book",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Swing from vines and gather gems while traveling through the jungle.",
+  "kind": "Sega Genesis",
+  "art": "118",
+  "code": "genesis-051"
+ },
+ {
+  "name": "Jungle Strike",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Defend the capital and then take the helicopter deep into the jungle.",
+  "kind": "Sega Genesis",
+  "art": "326",
+  "code": "genesis-052"
+ },
+ {
+  "name": "Landstalker: The Treasures of King Nole",
+  "year": 1993,
+  "genre": "Adventure",
+  "plot": "Read an isometric landscape to jump between ledges and uncover hidden treasure.",
+  "kind": "Sega Genesis",
+  "art": "222",
+  "code": "genesis-053"
+ },
+ {
+  "name": "Lethal Enforcers",
+  "year": 1993,
+  "genre": "Shooter",
+  "plot": "Aim a light gun at bank robbers while keeping bystanders out of danger.",
+  "kind": "Sega Genesis",
+  "art": "627",
+  "code": "genesis-054"
+ },
+ {
+  "name": "Light Crusader",
+  "year": 1995,
+  "genre": "Adventure",
+  "plot": "Push blocks, solve mechanical puzzles and rescue villagers from a dungeon.",
+  "kind": "Sega Genesis",
+  "art": "221",
+  "code": "genesis-055"
+ },
+ {
+  "name": "Lotus II: R.E.C.S.",
+  "year": 1993,
+  "genre": "Racing",
+  "plot": "Create custom tracks and race a sports car past traffic and roadside hazards.",
+  "kind": "Sega Genesis",
+  "art": "322",
+  "code": "genesis-056"
+ },
+ {
+  "name": "Madden NFL 95",
+  "year": 1994,
+  "genre": "Football",
+  "plot": "Call audibles and guide a pro team through a full football season.",
+  "kind": "Sega Genesis",
+  "art": "308",
+  "code": "genesis-057"
+ },
+ {
+  "name": "Madden NFL 96",
+  "year": 1995,
+  "genre": "Football",
+  "plot": "Run a two-minute drill and work the clock to set up the winning kick.",
+  "kind": "Sega Genesis",
+  "art": "309",
+  "code": "genesis-058"
+ },
+ {
+  "name": "Marble Madness",
+  "year": 1991,
+  "genre": "Arcade",
+  "plot": "Guide a marble down twisting ramps before the timer expires.",
+  "kind": "Sega Genesis",
+  "art": "129",
+  "code": "genesis-059"
+ },
+ {
+  "name": "Mega Bomberman",
+  "year": 1995,
+  "genre": "Puzzle",
+  "plot": "Ride creatures with special abilities and trap friends in explosive mazes.",
+  "kind": "Sega Genesis",
+  "art": "531",
+  "code": "genesis-060"
+ },
+ {
+  "name": "Michael Jackson's Moonwalker",
+  "year": 1990,
+  "genre": "Action",
+  "plot": "Search nightclubs and city streets for children hidden behind doors.",
+  "kind": "Sega Genesis",
+  "art": "529",
+  "code": "genesis-061"
+ },
+ {
+  "name": "Mickey's Ultimate Challenge",
+  "year": 1994,
+  "genre": "Puzzle",
+  "plot": "Play memory and logic games to help a library escape a spell.",
+  "kind": "Sega Genesis",
+  "art": "107",
+  "code": "genesis-062"
+ },
+ {
+  "name": "Mighty Morphin Power Rangers: The Movie",
+  "year": 1995,
+  "genre": "Brawler",
+  "plot": "Fight through city streets with a partner and call in giant machines for bigger opponents.",
+  "kind": "Sega Genesis",
+  "art": "524",
+  "code": "genesis-063"
+ },
+ {
+  "name": "Ms. Pac-Man",
+  "year": 1991,
+  "genre": "Arcade",
+  "plot": "Clear a series of mazes, chase fruit and turn the tables on four ghosts.",
+  "kind": "Sega Genesis",
+  "art": "113",
+  "code": "genesis-064"
+ },
+ {
+  "name": "MUSHA",
+  "year": 1991,
+  "genre": "Shooter",
+  "plot": "Steer a flying suit of armor through swarms of mechanical enemies.",
+  "kind": "Sega Genesis",
+  "art": "416",
+  "code": "genesis-065"
+ },
+ {
+  "name": "Mutant Chronicles: Doom Troopers",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Take a pair of heavily armed soldiers into an interplanetary war.",
+  "kind": "Sega Genesis",
+  "art": "017",
+  "code": "genesis-066"
+ },
+ {
+  "name": "Mutant League Football",
+  "year": 1993,
+  "genre": "Football",
+  "plot": "Call dirty tricks, avoid land mines and keep enough mutants on the field to finish.",
+  "kind": "Sega Genesis",
+  "art": "305",
+  "code": "genesis-067"
+ },
+ {
+  "name": "Mutant League Hockey",
+  "year": 1994,
+  "genre": "Hockey",
+  "plot": "Survive a hockey season on rinks full of holes, traps and brawling opponents.",
+  "kind": "Sega Genesis",
+  "art": "301",
+  "code": "genesis-068"
+ },
+ {
+  "name": "NBA Live 95",
+  "year": 1994,
+  "genre": "Basketball",
+  "plot": "Run a fast break from a diagonal perspective and build a roster with custom trades.",
+  "kind": "Sega Genesis",
+  "art": "300",
+  "code": "genesis-069"
+ },
+ {
+  "name": "NBA Live 96",
+  "year": 1995,
+  "genre": "Basketball",
+  "plot": "Create a player and try to take a new expansion team to the playoffs.",
+  "kind": "Sega Genesis",
+  "art": "006",
+  "code": "genesis-070"
+ },
+ {
+  "name": "NFL '95",
+  "year": 1994,
+  "genre": "Football",
+  "plot": "Select a formation and throw downfield with a close-up passing window.",
+  "kind": "Sega Genesis",
+  "art": "007",
+  "code": "genesis-071"
+ },
+ {
+  "name": "NHL '94",
+  "year": 1993,
+  "genre": "Hockey",
+  "plot": "Set up one-timers, change lines and take a game into a penalty shootout.",
+  "kind": "Sega Genesis",
+  "art": "302",
+  "code": "genesis-072"
+ },
+ {
+  "name": "NHL 95",
+  "year": 1994,
+  "genre": "Hockey",
+  "plot": "Trade players and track your statistics over a full season on the ice.",
+  "kind": "Sega Genesis",
+  "art": "310",
+  "code": "genesis-073"
+ },
+ {
+  "name": "NHL 96",
+  "year": 1995,
+  "genre": "Hockey",
+  "plot": "Try a spin move to beat a defender and set up a quick goal from the slot.",
+  "kind": "Sega Genesis",
+  "art": "009",
+  "code": "genesis-074"
+ },
+ {
+  "name": "Out Run",
+  "year": 1991,
+  "genre": "Racing",
+  "plot": "Pick a radio station, race the clock and choose a different highway at every fork.",
+  "kind": "Sega Genesis",
+  "art": "328",
+  "code": "genesis-075"
+ },
+ {
+  "name": "OutRun 2019",
+  "year": 1993,
+  "genre": "Racing",
+  "plot": "Hit the turbo and race a rocket-powered car down elevated roads.",
+  "kind": "Sega Genesis",
+  "art": "332",
+  "code": "genesis-076"
+ },
+ {
+  "name": "Phantasy Star II",
+  "year": 1990,
+  "genre": "RPG",
+  "plot": "Investigate a failing planetary computer in a solar system threatened by monsters.",
+  "kind": "Sega Genesis",
+  "art": "401",
+  "code": "genesis-077"
+ },
+ {
+  "name": "Phantasy Star III: Generations of Doom",
+  "year": 1991,
+  "genre": "RPG",
+  "plot": "Choose whom to marry and follow the next generation through a changing world.",
+  "kind": "Sega Genesis",
+  "art": "211",
+  "code": "genesis-078"
+ },
+ {
+  "name": "Phantasy Star IV: The End of the Millennium",
+  "year": 1995,
+  "genre": "RPG",
+  "plot": "A team of hunters uncovers an ancient threat and learns to combine attacks in battle.",
+  "kind": "Sega Genesis",
+  "art": "226",
+  "code": "genesis-079"
+ },
+ {
+  "name": "Pirates! Gold",
+  "year": 1993,
+  "genre": "Adventure",
+  "plot": "Command a ship, duel captains and hunt for buried treasure across the Caribbean.",
+  "kind": "Sega Genesis",
+  "art": "023",
+  "code": "genesis-080"
+ },
+ {
+  "name": "QuackShot Starring Donald Duck",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Follow an old map around the globe with a plunger gun for climbing walls.",
+  "kind": "Sega Genesis",
+  "art": "116",
+  "code": "genesis-081"
+ },
+ {
+  "name": "Ranger X",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Recharge a powered suit in sunlight and coordinate attacks with a support vehicle.",
+  "kind": "Sega Genesis",
+  "art": "415",
+  "code": "genesis-082"
+ },
+ {
+  "name": "The Revenge of Shinobi",
+  "year": 1989,
+  "genre": "Action",
+  "plot": "Master double jumps and a spread of throwing stars on a mission of revenge.",
+  "kind": "Sega Genesis",
+  "art": "512",
+  "code": "genesis-083"
+ },
+ {
+  "name": "Ristar",
+  "year": 1995,
+  "genre": "Platformer",
+  "plot": "Grab enemies, swing around poles and fling yourself through a distant solar system.",
+  "kind": "Sega Genesis",
+  "art": "103",
+  "code": "genesis-084"
+ },
+ {
+  "name": "Road Rash",
+  "year": 1991,
+  "genre": "Racing",
+  "plot": "Buy a faster bike and fight to keep your place on the California highways.",
+  "kind": "Sega Genesis",
+  "art": "002",
+  "code": "genesis-085"
+ },
+ {
+  "name": "Road Rash II",
+  "year": 1992,
+  "genre": "Racing",
+  "plot": "Race a friend across five states in a split-screen motorcycle showdown.",
+  "kind": "Sega Genesis",
+  "art": "318",
+  "code": "genesis-086"
+ },
+ {
+  "name": "Road Rash 3",
+  "year": 1995,
+  "genre": "Racing",
+  "plot": "Take motorcycle combat overseas and upgrade your bike between races.",
+  "kind": "Sega Genesis",
+  "art": "321",
+  "code": "genesis-087"
+ },
+ {
+  "name": "Rocket Knight Adventures",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Ricochet off walls in a rocket-powered suit to defend a kingdom from invasion.",
+  "kind": "Sega Genesis",
+  "art": "422",
+  "code": "genesis-088"
+ },
+ {
+  "name": "Rolling Thunder 2",
+  "year": 1992,
+  "genre": "Action",
+  "plot": "Duck behind doors and jump between floors as two agents infiltrate enemy bases.",
+  "kind": "Sega Genesis",
+  "art": "532",
+  "code": "genesis-089"
+ },
+ {
+  "name": "Rolling Thunder 3",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Select a special weapon for each mission and hunt down an enemy agent.",
+  "kind": "Sega Genesis",
+  "art": "625",
+  "code": "genesis-090"
+ },
+ {
+  "name": "Samurai Shodown",
+  "year": 1994,
+  "genre": "Fighting",
+  "plot": "Manage the distance between fighters in a series of tense weapon duels.",
+  "kind": "Sega Genesis",
+  "art": "514",
+  "code": "genesis-091"
+ },
+ {
+  "name": "Shadow Dancer: The Secret of Shinobi",
+  "year": 1990,
+  "genre": "Action",
+  "plot": "Send a canine partner ahead to distract enemies before moving in to rescue hostages.",
+  "kind": "Sega Genesis",
+  "art": "517",
+  "code": "genesis-092"
+ },
+ {
+  "name": "Shadow of the Beast",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Cross a sinister landscape to break the spell that turned a child into a beast.",
+  "kind": "Sega Genesis",
+  "art": "235",
+  "code": "genesis-093"
+ },
+ {
+  "name": "Shining Force",
+  "year": 1993,
+  "genre": "Strategy",
+  "plot": "Recruit allies and position them on a grid to take advantage of terrain and attack range.",
+  "kind": "Sega Genesis",
+  "art": "224",
+  "code": "genesis-094"
+ },
+ {
+  "name": "Shining Force II",
+  "year": 1994,
+  "genre": "Strategy",
+  "plot": "Explore an open world between turn-based battles and promote veterans into new roles.",
+  "kind": "Sega Genesis",
+  "art": "212",
+  "code": "genesis-095"
+ },
+ {
+  "name": "Shining in the Darkness",
+  "year": 1991,
+  "genre": "RPG",
+  "plot": "Map a winding first-person labyrinth and find companions for a royal rescue mission.",
+  "kind": "Sega Genesis",
+  "art": "203",
+  "code": "genesis-096"
+ },
+ {
+  "name": "Shinobi III: Return of the Ninja Master",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Run along walls, jump between trains and defeat rivals with carefully timed attacks.",
+  "kind": "Sega Genesis",
+  "art": "516",
+  "code": "genesis-097"
+ },
+ {
+  "name": "Sonic & Knuckles",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Glide and climb walls or race through the original routes. Try the lock-on cartridge feature.",
+  "kind": "Sega Genesis",
+  "art": "609",
+  "code": "genesis-098"
+ },
+ {
+  "name": "Sonic the Hedgehog",
+  "year": 1991,
+  "genre": "Platformer",
+  "plot": "Collect rings, race around loops and hunt for hidden emeralds in rotating mazes.",
+  "kind": "Sega Genesis",
+  "art": "607",
+  "code": "genesis-099"
+ },
+ {
+  "name": "Sonic the Hedgehog 2",
+  "year": 1992,
+  "genre": "Platformer",
+  "plot": "Take a friend along for a high-speed dash through twisting chemical plants and casinos.",
+  "kind": "Sega Genesis",
+  "art": "608",
+  "code": "genesis-100"
+ },
+ {
+  "name": "Sonic the Hedgehog 3",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Use elemental shields to discover new routes through an island full of traps.",
+  "kind": "Sega Genesis",
+  "art": "611",
+  "code": "genesis-101"
+ },
+ {
+  "name": "Sonic the Hedgehog Spinball",
+  "year": 1993,
+  "genre": "Pinball",
+  "plot": "Become the pinball in a mechanical fortress and collect emeralds to reach the next level.",
+  "kind": "Sega Genesis",
+  "art": "610",
+  "code": "genesis-102"
+ },
+ {
+  "name": "Space Harrier II",
+  "year": 1989,
+  "genre": "Shooter",
+  "plot": "Fly toward the horizon, dodging pillars and attacking creatures as they rush into view.",
+  "kind": "Sega Genesis",
+  "art": "426",
+  "code": "genesis-103"
+ },
+ {
+  "name": "Splatterhouse 3",
+  "year": 1993,
+  "genre": "Horror",
+  "plot": "Explore a mansion against the clock to save a family from a terrible fate.",
+  "kind": "Sega Genesis",
+  "art": "535",
+  "code": "genesis-104"
+ },
+ {
+  "name": "Streets of Rage",
+  "year": 1991,
+  "genre": "Brawler",
+  "plot": "Borrow a second controller and fight a criminal syndicate through neon-lit streets.",
+  "kind": "Sega Genesis",
+  "art": "500",
+  "code": "genesis-105"
+ },
+ {
+  "name": "Streets of Rage 2",
+  "year": 1992,
+  "genre": "Brawler",
+  "plot": "Choose one of four fighters and rescue a missing friend with special attacks and throws.",
+  "kind": "Sega Genesis",
+  "art": "527",
+  "code": "genesis-106"
+ },
+ {
+  "name": "Streets of Rage 3",
+  "year": 1994,
+  "genre": "Brawler",
+  "plot": "Dash and roll through city streets as a conspiracy threatens to replace officials with robots.",
+  "kind": "Sega Genesis",
+  "art": "501",
+  "code": "genesis-107"
+ },
+ {
+  "name": "Strider",
+  "year": 1990,
+  "genre": "Action",
+  "plot": "Slice through machines and cling to walls in a chase across a futuristic world.",
+  "kind": "Sega Genesis",
+  "art": "232",
+  "code": "genesis-108"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles: The Hyperstone Heist",
+  "year": 1992,
+  "genre": "Brawler",
+  "plot": "Recover a stolen stone before a villain can shrink the entire city.",
+  "kind": "Sega Genesis",
+  "art": "530",
+  "code": "genesis-109"
+ },
+ {
+  "name": "Thunder Force II",
+  "year": 1989,
+  "genre": "Shooter",
+  "plot": "Switch between overhead raids on enemy bases and side-scrolling flight.",
+  "kind": "Sega Genesis",
+  "art": "405",
+  "code": "genesis-110"
+ },
+ {
+  "name": "Thunder Force III",
+  "year": 1990,
+  "genre": "Shooter",
+  "plot": "Select a starting planet and change weapons on the fly as the landscape twists around you.",
+  "kind": "Sega Genesis",
+  "art": "433",
+  "code": "genesis-111"
+ },
+ {
+  "name": "Lightening Force: Quest for the Darkstar",
+  "year": 1993,
+  "genre": "Shooter",
+  "plot": "Adjust your speed to weave through towering stages and charge a devastating laser.",
+  "kind": "Sega Genesis",
+  "art": "427",
+  "code": "genesis-112"
+ },
+ {
+  "name": "ToeJam & Earl",
+  "year": 1991,
+  "genre": "Adventure",
+  "plot": "Search floating islands for missing spaceship parts and try mysterious presents.",
+  "kind": "Sega Genesis",
+  "art": "632",
+  "code": "genesis-113"
+ },
+ {
+  "name": "ToeJam & Earl in Panic on Funkotron",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Capture visiting earthlings in jars and return them home before they wreck the planet.",
+  "kind": "Sega Genesis",
+  "art": "631",
+  "code": "genesis-114"
+ },
+ {
+  "name": "Top Gear 2",
+  "year": 1994,
+  "genre": "Racing",
+  "plot": "Spend prize money on upgrades and adapt to changing weather on a world tour.",
+  "kind": "Sega Genesis",
+  "art": "329",
+  "code": "genesis-115"
+ },
+ {
+  "name": "Uncharted Waters",
+  "year": 1992,
+  "genre": "Simulation",
+  "plot": "Chart trade routes, survive storms and seek a fortune on the high seas.",
+  "kind": "Sega Genesis",
+  "art": "612",
+  "code": "genesis-116"
+ },
+ {
+  "name": "Urban Strike",
+  "year": 1994,
+  "genre": "Action",
+  "plot": "Fly a combat helicopter over American cities and leave the cockpit for missions on foot.",
+  "kind": "Sega Genesis",
+  "art": "333",
+  "code": "genesis-117"
+ },
+ {
+  "name": "Vectorman",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Fire energy shots and transform into vehicles to clean up a planet run by machines.",
+  "kind": "Sega Genesis",
+  "art": "417",
+  "code": "genesis-118"
+ },
+ {
+  "name": "Virtua Racing",
+  "year": 1994,
+  "genre": "Racing",
+  "plot": "Switch between four camera positions while racing through a polygonal landscape.",
+  "kind": "Sega Genesis",
+  "art": "319",
+  "code": "genesis-119"
+ },
+ {
+  "name": "Wonder Boy in Monster World",
+  "year": 1992,
+  "genre": "Adventure",
+  "plot": "Discover new gear and secret passages on a journey to defeat invading monsters.",
+  "kind": "Sega Genesis",
+  "art": "234",
+  "code": "genesis-120"
+ },
+ {
+  "name": "World of Illusion Starring Mickey Mouse and Donald Duck",
+  "year": 1993,
+  "genre": "Platformer",
+  "plot": "Use a magic cape to transform enemies and work with a partner to reach hidden paths.",
+  "kind": "Sega Genesis",
+  "art": "125",
+  "code": "genesis-121"
+ },
+ {
+  "name": "World Series Baseball",
+  "year": 1994,
+  "genre": "Baseball",
+  "plot": "Watch the pitch from behind the batter and time your swing for a home run.",
+  "kind": "Sega Genesis",
+  "art": "303",
+  "code": "genesis-122"
+ },
+ {
+  "name": "X-Men",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Switch between mutants to escape a dangerous training simulation.",
+  "kind": "Sega Genesis",
+  "art": "506",
+  "code": "genesis-123"
+ },
+ {
+  "name": "X-Men 2: Clone Wars",
+  "year": 1995,
+  "genre": "Action",
+  "plot": "Start in the snow and use the unique powers of a mutant team against an alien invasion.",
+  "kind": "Sega Genesis",
+  "art": "507",
+  "code": "genesis-124"
+ },
+ {
+  "name": "Zero the Kamikaze Squirrel",
+  "year": 1994,
+  "genre": "Platformer",
+  "plot": "Glide through forests and practice aerial maneuvers to rescue a kidnapped father.",
+  "kind": "Sega Genesis",
+  "art": "630",
+  "code": "genesis-125"
+ },
+ {
+  "name": "Zombies Ate My Neighbors",
+  "year": 1993,
+  "genre": "Action",
+  "plot": "Search backyards and shopping malls for survivors before the monsters find them.",
+  "kind": "Sega Genesis",
+  "art": "523",
+  "code": "genesis-126"
+ }
+]

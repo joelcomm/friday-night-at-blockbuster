@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23064188'/%3E%3Cpath d='M3 10L26 5l2 7q-4 3 1 5l1 5-23 5-1-5q4-3-1-5z' fill='%23ffcd17'/%3E%3C/svg%3E">
+<title>Friday Night at Blockbuster • 1995</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="description" content="It's Friday night in 1995. Walk the aisles, pick a VHS, grab popcorn and check out at Blockbuster Video.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Friday Night at Blockbuster • 1995">
+<meta property="og:description" content="A walkable video store, 2,412 movies, 252 games and one big decision. What are you renting tonight?">
+<meta property="og:image" content="friday-night.jpg">
+<meta name="twitter:image" content="friday-night.jpg">
+<meta name="twitter:image:alt" content="A Blockbuster Video store in 1995, looking past the popcorn machine toward the New Releases wall.">
+<meta name="theme-color" content="#061633">
+<style>/*CSS*/</style></head>
+<body>
+<canvas id="scene" tabindex="0" aria-label="Blockbuster Video. Use WASD to walk, drag to look or click for mouse look, E to interact, C to crouch or stand up."></canvas>
+<div id="load"><strong>BLOCKBUSTER</strong><small>Loading Friday night…</small></div>
+<div id="hud">
+ <div id="stamp"><div><b></b>FRI&nbsp; DEC 15 1995</div><span id="clock">8:42 PM</span></div>
+ <nav class="glass">
+  <button id="find" title="Find a movie or game (/)" aria-label="Find a movie or game"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+  <button id="views" title="Store views (V)" aria-label="Store views" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h5l2-3h4l2 3h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg><span>Views</span></button>
+  <i></i>
+  <button id="sound" title="Sound (M)" aria-label="Enable sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3z"/><path id="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path id="mute" d="m16 9 6 6m0-6-6 6"/></svg></button>
+  <button id="full" title="Fullscreen (F)" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
+  <i></i>
+  <button id="basket" title="My rentals (B)" aria-label="My rentals"><svg viewBox="0 0 24 24"><path d="m2 10 3 10h14l3-10zM6 10l4-7m8 7-4-7M9 14v2m6-2v2"/></svg><b id="count">0</b></button>
+  <div id="menu" class="glass" hidden></div>
+ </nav>
+ <div id="focus" hidden></div>
+ <div id="hint" hidden></div>
+ <footer class="glass"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>Walk<i></i>
+ <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>Look<i></i>
+ <kbd class="gold">E</kbd>Interact<i></i><kbd>C</kbd><span id="stance">Crouch</span><i></i><kbd>R</kbd>Reset view<i></i><kbd>H</kbd>Hide</footer>
+ <div id="stick"><div></div></div><button id="action">E</button>
+</div>
+<div id="note" role="status" hidden></div>
+<div id="veil" hidden><section id="panel" role="dialog" aria-modal="true" aria-label="Store details"></section></div>
+<script>/*APP*/</script></body></html>
